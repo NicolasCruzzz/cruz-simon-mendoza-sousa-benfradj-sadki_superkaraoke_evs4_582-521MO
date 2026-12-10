@@ -36,5 +36,5 @@ Le but du projet est de chanter un karaoke, seul ou à deux, en ajoutant des eff
 ### Visualisation
 
 
-![Synoptique](assets/images/synoptique_evs4.png)
+![Synoptique](assets/images/synoptique_evs4.jpg)
 ![Emplacement installation](assets/images/emplacement_installation.png)
