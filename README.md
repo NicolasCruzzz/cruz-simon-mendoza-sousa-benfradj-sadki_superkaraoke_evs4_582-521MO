@@ -32,3 +32,9 @@ Le but du projet est de chanter un karaoke, seul ou à deux, en ajoutant des eff
 - QLC+ (contôler les lumières)
 - PureData (faire le lien des données entre l'audio entrant et le visuel sortant)
 - Touchdesigner (faire l'effet sortant du visuel)
+
+### Visualisation
+
+
+![Synoptique](assets/images/synoptique_evs4.png)
+![Emplacement installation](assets/images/emplacement_installation.png)
